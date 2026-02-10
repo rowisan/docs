@@ -1,0 +1,10 @@
+We want to enable hybrid address mapping only for selected markets
+using market-specific configuration flags.
+
+Constraints:
+- Mapper must stay clean
+- No hardcoded market checks
+- Backward compatible
+- Future global enablement
+
+Propose production-ready Spring Boot design with config + strategy.
